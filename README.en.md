@@ -4,6 +4,8 @@
 
 Python examples for the A4A API, which returns financial statements and filings of Korean listed companies **as they were known on a given date**.
 
+It covers KOSPI and KOSDAQ companies and keeps those that were later delisted. It is built for quant backtesting, factor research on financial statements and analysis of DART filings.
+
 Backtests usually drift from live results for two reasons.
 
 - **Look-ahead bias**: using financial figures that had not been filed yet on that date
