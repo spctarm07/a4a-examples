@@ -15,6 +15,7 @@ The examples below show how large these two effects are, with real numbers.
 
 - Service site, in Korean: https://a4a.kr
 - Guide for AI agents, in Korean: https://api.a4a.kr/llms.txt
+- MCP server to connect your AI directly: https://github.com/spctarm07/a4a-mcp
 
 The service and its documentation are written in Korean. The scripts print Korean text, so this page restates their results in English.
 

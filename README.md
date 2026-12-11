@@ -15,6 +15,7 @@
 
 - 안내와 무료 가입: https://a4a.kr
 - AI 에이전트용 설명서: https://api.a4a.kr/llms.txt
+- 내 AI에 바로 연결하는 MCP 서버: https://github.com/spctarm07/a4a-mcp
 
 ## 준비
 
