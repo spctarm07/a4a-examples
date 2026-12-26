@@ -99,13 +99,12 @@ Each plan covers a different set of companies and dates. To get the results show
 
 | Example | Plan needed | With a free key |
 |---|---|---|
-| 1 | Research | Values filed in the last 12 weeks are hidden, so the last row shows the previous quarter |
-| 2, 5 | Free or Research | Same results |
-| 3 | Research | Counts within the 50 sample companies |
-| 4 | Research billed yearly, or All-in-one | Picks within the 50 sample companies |
+| 1 | Plus or higher | Values filed in the last 12 weeks are hidden, so the last row shows the previous quarter |
+| 2, 3, 5 | Free | Same results |
+| 4 | Research billed yearly, or All-in-one | Picks within the 50 sample companies and the companies you chose |
 
 - All-in-one runs every example as shown.
-- Plus only answers questions about today, so these examples, which ask about past dates, do not run on it.
+- On the free plan and Plus, past-date queries on financials cover the 50 sample companies and 20 companies of your choice. Research covers every company. The list of companies listed on a past date is complete even with a free key.
 - Example 4 downloads several years of values for every company. On the research plan billed monthly it stops partway because it exceeds the daily row limit.
 
 When a plan leaves some rows out, the examples print one line starting with `[알림]`, which means notice.
