@@ -68,7 +68,7 @@ The script picks the top 20 companies by ROA on the first trading day of 2020, i
 
 Results for 2020-01-02:
 
-- Picked by both: 11 stocks. Different: 9 stocks.
+- Picked by both: 12 stocks. Different: 8 stocks.
 - Of the 20 picked by the common approach, 20 used figures that had not been filed yet on that day.
 - Of the 20 picked point-in-time, 2 are no longer listed today.
 
@@ -95,7 +95,18 @@ python 05_pbr_with_your_prices.py my_prices.csv
 
 ## Plans and the examples
 
-Each plan covers a different set of companies and dates. Examples 3 and 4 query every listed company on a past date, which requires the research plan.
+Each plan covers a different set of companies and dates. To get the results shown above you need the plan listed here.
+
+| Example | Plan needed | With a free key |
+|---|---|---|
+| 1 | Research | Values filed in the last 12 weeks are hidden, so the last row shows the previous quarter |
+| 2, 5 | Free or Research | Same results |
+| 3 | Research | Counts within the 50 sample companies |
+| 4 | Research billed yearly, or All-in-one | Picks within the 50 sample companies |
+
+- All-in-one runs every example as shown.
+- Plus only answers questions about today, so these examples, which ask about past dates, do not run on it.
+- Example 4 downloads several years of values for every company. On the research plan billed monthly it stops partway because it exceeds the daily row limit.
 
 When a plan leaves some rows out, the examples print one line starting with `[알림]`, which means notice.
 
